@@ -1,0 +1,18 @@
+2025-09-17 17:42:34,016 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-17 17:42:34,016 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-17 17:42:34,016 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-17 17:42:34,070 - db_helper - INFO - Fetched expenses for the date '2024-10-10'
+2025-09-17 17:46:27,411 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-17 17:46:27,412 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-17 17:46:27,413 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-17 17:46:27,444 - db_helper - INFO - Deleted expenses for the date '2024-10-10'
+2025-09-17 17:46:31,276 - db_helper - INFO - Inserted expenses for the date '2024-10-10'
+2025-09-17 17:46:35,342 - db_helper - INFO - Inserted expenses for the date '2024-10-10'
+2025-09-17 17:46:39,124 - db_helper - INFO - Inserted expenses for the date '2024-10-10'
+2025-09-17 17:47:04,146 - db_helper - INFO - Fetched expenses for the date '2024-10-10'
+
+
+2025-09-17 17:50:58,084 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-17 17:50:58,085 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-17 17:50:58,085 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-17 17:50:58,093 - logging_setup - INFO - Fetched expenses for the date '2024-10-10'

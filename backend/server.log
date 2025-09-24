@@ -1,0 +1,22 @@
+2025-09-17 17:59:06,924 - mysql.connector - DEBUG - Building SSL context
+2025-09-17 17:59:10,591 - mysql.connector - DEBUG - Switching to SSL
+2025-09-17 17:59:10,621 - mysql.connector - DEBUG - SSL has been enabled
+2025-09-17 17:59:10,622 - mysql.connector - DEBUG - Starting authorization phase
+2025-09-17 17:59:10,622 - mysql.connector - DEBUG - The provided initial strategy is caching_sha2_password
+2025-09-17 17:59:10,622 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-17 17:59:10,623 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-17 17:59:10,623 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-17 17:59:10,623 - mysql.connector - DEBUG - Exchanging further packets
+2025-09-17 17:59:10,624 - mysql.connector - DEBUG - caching_sha2_password completed succesfully
+2025-09-17 17:59:10,635 - logging_setup - INFO - Fetched expenses for the date '2024-10-10'
+2025-09-17 18:01:58,170 - mysql.connector - DEBUG - Building SSL context
+2025-09-17 18:02:02,202 - mysql.connector - DEBUG - Switching to SSL
+2025-09-17 18:02:02,210 - mysql.connector - DEBUG - SSL has been enabled
+2025-09-17 18:02:02,210 - mysql.connector - DEBUG - Starting authorization phase
+2025-09-17 18:02:02,211 - mysql.connector - DEBUG - The provided initial strategy is caching_sha2_password
+2025-09-17 18:02:02,211 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-09-17 18:02:02,211 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-09-17 18:02:02,211 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-09-17 18:02:02,212 - mysql.connector - DEBUG - Exchanging further packets
+2025-09-17 18:02:02,213 - mysql.connector - DEBUG - caching_sha2_password completed succesfully
+2025-09-17 18:02:02,225 - db_helper - INFO - Fetched expenses for the date '2024-10-10'

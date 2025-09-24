@@ -1,0 +1,8 @@
+streamlit==1.37.1
+pandas
+pytest
+pydantic
+fastapi
+uvicorn
+mysql-connector
+requests
